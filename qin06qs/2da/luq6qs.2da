@@ -1,0 +1,27 @@
+2DA V1.0
+*
+           ABILITY    ICON       STRREF     MIN_LEV    MAX_LEVEL  NUM_ALLOWED PREREQUISITE EXCLUDED_BY ALIGNMENT_RESTRICT 
+1          AP_Q6QSL1  *          *          1          99         5          *          *          *          
+2          AP_Q6QSL2  *          *          1          99         2          AP_Q6QSL1  *          *          
+3          GA_Q6QSL3  *          *          1          99         1          AP_Q6QSL2  *          *          
+4          AP_Q6QSL4  *          *          1          99         5          GA_Q6QSL3  *          *          
+5          AP_Q6QSL5  *          *          1          99         1          AP_Q6QSL4  *          *          
+6          AP_Q6QSL6  *          *          1          99         3          AP_Q6QSL5  *          *          
+7          AP_Q6QSL7  *          *          1          99         5          AP_Q6QSL6  *          *          
+8          AP_Q6QSG1  *          *          1          99         5          *          *          *          
+9          AP_Q6QSG2  *          *          1          99         2          AP_Q6QSG1  *          *          
+10         AP_Q6QSG3  *          *          1          99         1          AP_Q6QSG2  *          *          
+11         AP_Q6QSG4  *          *          1          99         5          AP_Q6QSG3  *          *          
+12         AP_Q6QSG5  *          *          1          99         1          AP_Q6QSG4  *          *          
+13         AP_Q6QSG6  *          *          1          99         3          AP_Q6QSG5  *          *          
+14         AP_Q6QSG7  *          *          1          99         5          AP_Q6QSG6  *          *          
+15         AP_Q6QSC1  *          *          1          99         5          *          *          *          
+16         AP_Q6QSC2  *          *          1          99         2          AP_Q6QSC1  *          *          
+17         AP_Q6QSC3  *          *          1          99         1          AP_Q6QSC2  *          *          
+18         AP_Q6QSC4  *          *          1          99         5          AP_Q6QSC3  *          *          
+19         AP_Q6QSC5  *          *          1          99         1          AP_Q6QSC4  *          *          
+20         AP_Q6QSC6  *          *          1          99         3          AP_Q6QSC5  *          *          
+21         AP_Q6QSC7  *          *          1          99         5          AP_Q6QSC6  *          *          
+22         GA_Q6QSL0  *          *          1          99         5          *          *          *          
+23         GA_Q6QSG0  *          *          1          99         5          *          *          *          
+24         GA_Q6QSC0  *          *          1          99         5          *          *          *          
